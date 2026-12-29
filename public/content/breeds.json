@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "golden",
+    "name": "金毛寻回犬",
+    "en": "Golden Retriever",
+    "indices": [
+      207
+    ],
+    "origin": "英国",
+    "size": "大型",
+    "categories": [
+      "陪伴",
+      "工作"
+    ],
+    "roles": [
+      "寻回",
+      "导盲"
+    ],
+    "colors": [
+      "金色",
+      "奶油色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "浓密防水双层毛，尾部有长饰毛",
+    "about": "宽阔的头部和柔和的眼神很有辨识度，常见于寻回和辅助工作。",
+    "care": "安排嗅闻和衔取游戏，游泳后彻底擦干耳廓。",
+    "similar": [
+      "lab",
+      "springer",
+      "bernese"
+    ],
+    "aliases": [
+      "金毛",
+      "黄金猎犬"
+    ],
+    "image": "/images/golden.jpg"
+  },
+  {
+    "id": "shiba",
+    "name": "柴犬",
+    "en": "Shiba Inu",
+    "indices": [],
+    "origin": "日本",
+    "size": "中型",
+    "categories": [
+      "陪伴"
+    ],
+    "roles": [
+      "狩猎"
+    ],
+    "colors": [
+      "赤色",
+      "黑褐色",
+      "胡麻色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "短而密的双层毛",
+    "about": "三角立耳、卷尾，脸颊两侧常有浅色里白。",
+    "care": "散步时使用可靠牵引，循序练习召回。",
+    "similar": [
+      "chow",
+      "pom",
+      "husky"
+    ],
+    "aliases": [
+      "柴柴",
+      "日本柴犬"
+    ],
+    "image": "/images/shiba.jpg"
+  },
+  {
+    "id": "border",
+    "name": "边境牧羊犬",
+    "en": "Border Collie",
+    "indices": [
+      232
+    ],
+    "origin": "英国",
+    "size": "中型",
+    "categories": [
+      "工作",
+      "陪伴"
+    ],
+    "roles": [
+      "牧羊"
+    ],
+    "colors": [
+      "黑白",
+      "棕白",
+      "陨石色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "长短两种被毛，带浓密底绒",
+    "about": "善于观察移动物体，牧羊时常以低姿态注视羊群。",
+    "care": "用找物、指令训练和充足休息平衡运动量。",
+    "similar": [
+      "sheltie",
+      "collie",
+      "gsd"
+    ],
+    "aliases": [
+      "边牧"
+    ],
+    "image": "/images/border.jpg"
+  },
+  {
+    "id": "corgi",
+    "name": "彭布罗克威尔士柯基犬",
+    "en": "Pembroke Welsh Corgi",
+    "indices": [
+      263
+    ],
+    "origin": "英国",
+    "size": "小型",
+    "categories": [
+      "陪伴",
+      "工作"
+    ],
+    "roles": [
+      "牧牛"
+    ],
+    "colors": [
+      "红白",
+      "三色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "中短双层毛",
+    "about": "直立的大耳与低矮身形是典型特征，历史上参与驱赶牛群。",
+    "care": "留意体重和防滑，少做反复的高处跳落。",
+    "similar": [
+      "sheltie",
+      "shiba",
+      "dachshund"
+    ],
+    "aliases": [
+      "柯基",
+      "威尔士柯基"
+    ],
+    "image": "/images/corgi.jpg"
+  },
+  {
+    "id": "samoyed",
+    "name": "萨摩耶犬",
+    "en": "Samoyed",
+    "indices": [
+      258
+    ],
+    "origin": "俄罗斯",
+    "size": "中型",
+    "categories": [
+      "陪伴",
+      "工作"
+    ],
+    "roles": [
+      "雪橇",
+      "牧鹿"
+    ],
+    "colors": [
+      "白色",
+      "奶油色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "蓬松长毛和厚底绒",
+    "about": "嘴角自然上扬，尾巴卷向背部，源自西伯利亚北部的工作犬。",
+    "care": "分层梳透底绒，夏季选择凉爽时段外出。",
+    "similar": [
+      "malamute",
+      "husky",
+      "chow"
+    ],
+    "aliases": [
+      "萨摩耶",
+      "萨摩"
+    ],
+    "image": "/images/samoyed.jpg"
+  },
+  {
+    "id": "lab",
+    "name": "拉布拉多寻回犬",
+    "en": "Labrador Retriever",
+    "indices": [
+      208
+    ],
+    "origin": "英国",
+    "size": "大型",
+    "categories": [
+      "工作",
+      "陪伴"
+    ],
+    "roles": [
+      "寻回",
+      "导盲"
+    ],
+    "colors": [
+      "黄色",
+      "黑色",
+      "巧克力色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "短密双层毛",
+    "about": "尾根粗壮，俗称水獭尾。祖先来自纽芬兰，现代犬种在英国发展。",
+    "care": "控制零食总量，安排渐进式游泳或寻回活动。",
+    "similar": [
+      "golden",
+      "rott",
+      "beagle"
+    ],
+    "aliases": [
+      "拉布拉多",
+      "拉拉"
+    ],
+    "image": "/images/lab.jpg"
+  },
+  {
+    "id": "husky",
+    "name": "西伯利亚雪橇犬",
+    "en": "Siberian Husky",
+    "indices": [
+      250
+    ],
+    "origin": "西伯利亚",
+    "size": "中型",
+    "categories": [
+      "陪伴",
+      "工作"
+    ],
+    "roles": [
+      "雪橇"
+    ],
+    "colors": [
+      "灰白",
+      "黑白",
+      "红白"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "中等长度双层毛",
+    "about": "体态轻盈、耳朵直立，脸部面罩花纹差异很大。",
+    "care": "户外重视牵引与防走失，安排耐力活动。",
+    "similar": [
+      "malamute",
+      "samoyed",
+      "shiba"
+    ],
+    "aliases": [
+      "哈士奇",
+      "二哈"
+    ],
+    "image": "/images/husky.jpg"
+  },
+  {
+    "id": "bichon",
+    "name": "比熊犬",
+    "en": "Bichon Frisé",
+    "indices": [],
+    "origin": "法国、比利时",
+    "size": "小型",
+    "categories": [
+      "观赏",
+      "陪伴"
+    ],
+    "roles": [
+      "伴侣"
+    ],
+    "colors": [
+      "白色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "细密柔软的卷毛",
+    "about": "圆眼、黑鼻和蓬松的白色被毛形成鲜明对比。",
+    "care": "保持眼周干爽，每天梳理易打结的耳后和四肢。",
+    "similar": [
+      "poodle",
+      "maltese",
+      "westie"
+    ],
+    "aliases": [
+      "比熊"
+    ],
+    "image": "/images/bichon.jpg"
+  },
+  {
+    "id": "pom",
+    "name": "博美犬",
+    "en": "Pomeranian",
+    "indices": [
+      259
+    ],
+    "origin": "德国",
+    "size": "小型",
+    "categories": [
+      "观赏",
+      "陪伴"
+    ],
+    "roles": [
+      "伴侣"
+    ],
+    "colors": [
+      "橙色",
+      "白色",
+      "黑色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "长直外毛与密软底绒",
+    "about": "属于德国尖嘴犬的小型变种，颈部有明显鬃毛。",
+    "care": "温和梳理底毛，散步选合身胸背。",
+    "similar": [
+      "samoyed",
+      "papillon",
+      "chi"
+    ],
+    "aliases": [
+      "博美"
+    ],
+    "image": "/images/pom.jpg"
+  },
+  {
+    "id": "poodle",
+    "name": "贵宾犬",
+    "en": "Poodle",
+    "indices": [
+      265,
+      266,
+      267
+    ],
+    "origin": "法国",
+    "size": "多规格",
+    "categories": [
+      "观赏",
+      "陪伴"
+    ],
+    "roles": [
+      "寻回",
+      "伴侣"
+    ],
+    "colors": [
+      "棕色",
+      "白色",
+      "黑色",
+      "灰色"
+    ],
+    "styles": [
+      "泰迪",
+      "泰迪装"
+    ],
+    "group": false,
+    "regions": [],
+    "coat": "卷毛或绳状毛",
+    "about": "体型有多个规格。泰迪通常指修剪造型或俗称，不能单列为犬种。",
+    "care": "定期梳通卷毛并修剪，留意耳后和腋下的毛结。",
+    "similar": [
+      "bichon",
+      "schnauzer",
+      "maltese"
+    ],
+    "aliases": [
+      "贵宾",
+      "玩具贵宾",
+      "迷你贵宾",
+      "标准贵宾"
+    ],
+    "image": "/images/poodle.jpg"
+  },
+  {
+    "id": "chi",
+    "name": "吉娃娃",
+    "en": "Chihuahua",
+    "indices": [
+      151
+    ],
+    "origin": "墨西哥",
+    "size": "小型",
+    "categories": [
+      "观赏",
+      "陪伴"
+    ],
+    "roles": [
+      "伴侣"
+    ],
+    "colors": [
+      "奶油色",
+      "棕色",
+      "黑色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "长毛和短毛两型",
+    "about": "小巧紧凑，耳朵大而直立，常有圆拱形头顶。",
+    "care": "寒冷时注意保暖，避免从高处跳下。",
+    "similar": [
+      "papillon",
+      "pom",
+      "york"
+    ],
+    "aliases": [
+      "芝娃娃"
+    ],
+    "image": "/images/chi.jpg"
+  },
+  {
+    "id": "shih",
+    "name": "西施犬",
+    "en": "Shih Tzu",
+    "indices": [
+      155
+    ],
+    "origin": "中国",
+    "size": "小型",
+    "categories": [
+      "观赏",
+      "陪伴",
+      "本土"
+    ],
+    "roles": [
+      "伴侣"
+    ],
+    "colors": [
+      "白棕",
+      "金白",
+      "黑白"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "长而丰厚的披毛",
+    "about": "口吻短，面部毛发向四周生长，尾巴覆于背部。",
+    "care": "日常梳理眼周被毛，高温时降低活动强度。",
+    "similar": [
+      "peke",
+      "maltese",
+      "york"
+    ],
+    "aliases": [
+      "西施"
+    ],
+    "image": "/images/shih.jpg"
+  },
+  {
+    "id": "french",
+    "name": "法国斗牛犬",
+    "en": "French Bulldog",
+    "indices": [
+      245
+    ],
+    "origin": "法国",
+    "size": "小型",
+    "categories": [
+      "陪伴"
+    ],
+    "roles": [
+      "伴侣"
+    ],
+    "colors": [
+      "虎斑",
+      "奶油色",
+      "花斑"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "细密短毛",
+    "about": "蝙蝠耳、短口吻和结实的躯干构成典型轮廓。",
+    "care": "避免炎热天气剧烈活动，保持褶皱清洁干爽。",
+    "similar": [
+      "bulldog",
+      "pug",
+      "shar"
+    ],
+    "aliases": [
+      "法斗"
+    ],
+    "image": "/images/french.jpg"
+  },
+  {
+    "id": "gsd",
+    "name": "德国牧羊犬",
+    "en": "German Shepherd",
+    "indices": [
+      235
+    ],
+    "origin": "德国",
+    "size": "大型",
+    "categories": [
+      "工作"
+    ],
+    "roles": [
+      "牧羊",
+      "警用",
+      "搜救"
+    ],
+    "colors": [
+      "黑褐色",
+      "狼灰",
+      "黑色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "双层毛，有长短之分",
+    "about": "口吻长、耳朵直立，常见于搜救和辅助任务。",
+    "care": "结合嗅闻和服从训练，成长期间合理安排负荷。",
+    "similar": [
+      "malinois",
+      "rott",
+      "collie"
+    ],
+    "aliases": [
+      "德牧",
+      "德国黑背"
+    ],
+    "image": "/images/gsd.jpg"
+  },
+  {
+    "id": "malinois",
+    "name": "比利时马里努阿犬",
+    "en": "Belgian Malinois",
+    "indices": [
+      225
+    ],
+    "origin": "比利时",
+    "size": "大型",
+    "categories": [
+      "工作"
+    ],
+    "roles": [
+      "牧羊",
+      "警用"
+    ],
+    "colors": [
+      "黄褐色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "短毛，常见黑色面罩",
+    "about": "比利时牧羊犬的短毛类型，体态轻快、耳朵直立。",
+    "care": "需要稳定训练与环境适应练习，重视放松能力。",
+    "similar": [
+      "gsd",
+      "doberman",
+      "rott"
+    ],
+    "aliases": [
+      "马犬",
+      "马里诺犬"
+    ],
+    "image": "/images/malinois.jpg"
+  },
+  {
+    "id": "rott",
+    "name": "罗威纳犬",
+    "en": "Rottweiler",
+    "indices": [
+      234
+    ],
+    "origin": "德国",
+    "size": "大型",
+    "categories": [
+      "工作"
+    ],
+    "roles": [
+      "护卫",
+      "牧牛"
+    ],
+    "colors": [
+      "黑褐色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "短直硬毛",
+    "about": "胸腔宽厚，眼上方、胸前和四肢常见棕色斑纹。",
+    "care": "尽早开展温和社会化，练习松绳随行。",
+    "similar": [
+      "doberman",
+      "gsd",
+      "lab"
+    ],
+    "aliases": [
+      "罗威纳"
+    ],
+    "image": "/images/rott.jpg"
+  },
+  {
+    "id": "peke",
+    "name": "北京犬",
+    "en": "Pekingese",
+    "indices": [
+      154
+    ],
+    "origin": "中国",
+    "size": "小型",
+    "categories": [
+      "本土",
+      "观赏",
+      "陪伴"
+    ],
+    "roles": [
+      "伴侣"
+    ],
+    "colors": [
+      "金色",
+      "白色",
+      "黑色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "长直披毛，颈部鬃毛丰富",
+    "about": "前躯较宽，面部较平，曾作为宫廷伴侣犬。",
+    "care": "注意避暑并梳理胸毛，保持面部清洁。",
+    "similar": [
+      "shih",
+      "pug",
+      "chow"
+    ],
+    "aliases": [
+      "京巴",
+      "狮子狗"
+    ],
+    "image": "/images/peke.jpg"
+  },
+  {
+    "id": "chow",
+    "name": "松狮犬",
+    "en": "Chow Chow",
+    "indices": [
+      260
+    ],
+    "origin": "中国",
+    "size": "中型",
+    "categories": [
+      "本土",
+      "陪伴"
+    ],
+    "roles": [
+      "看护"
+    ],
+    "colors": [
+      "红色",
+      "黑色",
+      "奶油色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "有粗毛和短毛型",
+    "about": "宽头、深色舌和卷向背部的尾巴具有辨识度。",
+    "care": "分层梳毛，逐步适应陌生人和护理操作。",
+    "similar": [
+      "shar",
+      "samoyed",
+      "tibet"
+    ],
+    "aliases": [
+      "松狮"
+    ],
+    "image": "/images/chow.jpg"
+  },
+  {
+    "id": "shar",
+    "name": "中国沙皮犬",
+    "en": "Shar Pei",
+    "indices": [],
+    "origin": "中国",
+    "size": "中型",
+    "categories": [
+      "本土",
+      "陪伴"
+    ],
+    "roles": [
+      "看护"
+    ],
+    "colors": [
+      "黄褐色",
+      "黑色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "短硬毛",
+    "about": "口吻宽厚，幼犬褶皱通常比成犬明显。",
+    "care": "定期查看皮肤褶皱，观察眼周变化。",
+    "similar": [
+      "chow",
+      "bulldog",
+      "pug"
+    ],
+    "aliases": [
+      "沙皮犬"
+    ],
+    "image": "/images/shar.jpg"
+  },
+  {
+    "id": "tibet",
+    "name": "藏獒",
+    "en": "Tibetan Mastiff",
+    "indices": [
+      244
+    ],
+    "origin": "中国",
+    "size": "大型",
+    "categories": [
+      "本土",
+      "工作"
+    ],
+    "roles": [
+      "守护"
+    ],
+    "colors": [
+      "黑褐色",
+      "金色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "浓密双层毛",
+    "about": "骨架厚实，颈肩部鬃毛丰富，传统上承担守护任务。",
+    "care": "需要安全围栏、充分空间和有经验的照护者。",
+    "similar": [
+      "chow",
+      "bernese",
+      "malamute"
+    ],
+    "aliases": [
+      "西藏獒犬"
+    ],
+    "image": "/images/tibet.jpg"
+  },
+  {
+    "id": "xiasi",
+    "name": "下司犬",
+    "en": "Xiasi Dog",
+    "indices": [],
+    "origin": "中国",
+    "size": "中型",
+    "categories": [
+      "本土",
+      "工作"
+    ],
+    "roles": [
+      "狩猎",
+      "看护"
+    ],
+    "colors": [
+      "白色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "常见白色粗毛，毛长有差异",
+    "about": "与贵州黔东南下司地区有关的地方犬，个体外观存在差异。",
+    "care": "提供安全活动空间，逐步练习召回与牵引。",
+    "similar": [
+      "westie",
+      "schnauzer",
+      "village"
+    ],
+    "aliases": [
+      "贵州下司犬"
+    ],
+    "image": "/images/xiasi.jpg"
+  },
+  {
+    "id": "village",
+    "name": "中华田园犬",
+    "en": "Chinese Village Dogs",
+    "indices": [],
+    "origin": "中国",
+    "size": "多规格",
+    "categories": [
+      "本土"
+    ],
+    "roles": [
+      "看护",
+      "伴侣"
+    ],
+    "colors": [
+      "多样"
+    ],
+    "styles": [],
+    "group": true,
+    "regions": [
+      "华北",
+      "江南",
+      "华南"
+    ],
+    "coat": "短毛、长毛等多种形态",
+    "about": "不同地区乡土犬的集合称谓。华北、江南和华南仅作地域检索，分群界线有待采样验证。",
+    "care": "根据个体的体况、生活史和环境适应程度安排活动。",
+    "similar": [
+      "xiasi",
+      "chow",
+      "shar"
+    ],
+    "aliases": [
+      "中国田园犬",
+      "土狗",
+      "田园犬"
+    ],
+    "image": "/images/village.jpg"
+  },
+  {
+    "id": "malamute",
+    "name": "阿拉斯加雪橇犬",
+    "en": "Alaskan Malamute",
+    "indices": [
+      249
+    ],
+    "origin": "美国",
+    "size": "大型",
+    "categories": [
+      "工作",
+      "陪伴"
+    ],
+    "roles": [
+      "雪橇"
+    ],
+    "colors": [
+      "灰白",
+      "红白"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "浓密粗硬的外毛和厚底绒",
+    "about": "体格厚实、尾羽丰满，传统上用于拖运重物。",
+    "care": "留意散热和换毛季护理，逐步提高运动负荷。",
+    "similar": [
+      "husky",
+      "samoyed",
+      "tibet"
+    ],
+    "aliases": [
+      "阿拉斯加"
+    ],
+    "image": "/images/malamute.jpg"
+  },
+  {
+    "id": "beagle",
+    "name": "比格犬",
+    "en": "Beagle",
+    "indices": [
+      162
+    ],
+    "origin": "英国",
+    "size": "中型",
+    "categories": [
+      "工作",
+      "陪伴"
+    ],
+    "roles": [
+      "嗅猎"
+    ],
+    "colors": [
+      "三色",
+      "黄白"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "短密毛",
+    "about": "垂耳、白色尾尖，常在地面持续追踪气味。",
+    "care": "使用长绳进行嗅闻游戏，外出避免追踪气味走失。",
+    "similar": [
+      "basset",
+      "springer",
+      "lab"
+    ],
+    "aliases": [
+      "米格鲁"
+    ],
+    "image": "/images/beagle.jpg"
+  },
+  {
+    "id": "schnauzer",
+    "name": "迷你雪纳瑞",
+    "en": "Miniature Schnauzer",
+    "indices": [
+      196
+    ],
+    "origin": "德国",
+    "size": "小型",
+    "categories": [
+      "陪伴",
+      "观赏"
+    ],
+    "roles": [
+      "捕鼠"
+    ],
+    "colors": [
+      "椒盐色",
+      "黑银色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "硬质外毛和柔软底毛",
+    "about": "浓眉和长胡须突出，身形方正。",
+    "care": "餐后清洁胡须，按毛质选择梳剪方式。",
+    "similar": [
+      "westie",
+      "poodle",
+      "york"
+    ],
+    "aliases": [
+      "雪纳瑞"
+    ],
+    "image": "/images/schnauzer.jpg"
+  },
+  {
+    "id": "pug",
+    "name": "巴哥犬",
+    "en": "Pug",
+    "indices": [
+      254
+    ],
+    "origin": "中国",
+    "size": "小型",
+    "categories": [
+      "陪伴",
+      "观赏",
+      "本土"
+    ],
+    "roles": [
+      "伴侣"
+    ],
+    "colors": [
+      "杏色",
+      "黑色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "短而光滑",
+    "about": "头部圆、口吻短，尾端常形成紧卷。",
+    "care": "以短时散步为主，注意温度和体重变化。",
+    "similar": [
+      "french",
+      "peke",
+      "bulldog"
+    ],
+    "aliases": [
+      "八哥犬",
+      "哈巴狗"
+    ],
+    "image": "/images/pug.jpg"
+  },
+  {
+    "id": "york",
+    "name": "约克夏梗",
+    "en": "Yorkshire Terrier",
+    "indices": [
+      187
+    ],
+    "origin": "英国",
+    "size": "小型",
+    "categories": [
+      "观赏",
+      "陪伴"
+    ],
+    "roles": [
+      "捕鼠",
+      "伴侣"
+    ],
+    "colors": [
+      "钢蓝棕"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "长直丝状毛",
+    "about": "小型梗犬，背部深色与头部棕色形成对比。",
+    "care": "轻柔梳理长毛，定期清洁口腔。",
+    "similar": [
+      "maltese",
+      "shih",
+      "papillon"
+    ],
+    "aliases": [
+      "约克夏"
+    ],
+    "image": "/images/york.jpg"
+  },
+  {
+    "id": "doberman",
+    "name": "杜宾犬",
+    "en": "Doberman",
+    "indices": [
+      236
+    ],
+    "origin": "德国",
+    "size": "大型",
+    "categories": [
+      "工作"
+    ],
+    "roles": [
+      "护卫"
+    ],
+    "colors": [
+      "黑褐色",
+      "棕色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "贴身短毛",
+    "about": "轮廓修长，胸深腰收，步幅舒展。",
+    "care": "保持规律活动，寒冷天气注意保暖。",
+    "similar": [
+      "rott",
+      "malinois",
+      "gsd"
+    ],
+    "aliases": [
+      "杜宾"
+    ],
+    "image": "/images/doberman.jpg"
+  },
+  {
+    "id": "dachshund",
+    "name": "腊肠犬",
+    "en": "Dachshund",
+    "indices": [],
+    "origin": "德国",
+    "size": "小型",
+    "categories": [
+      "陪伴",
+      "工作"
+    ],
+    "roles": [
+      "狩猎"
+    ],
+    "colors": [
+      "红色",
+      "黑褐色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "短毛、长毛和刚毛型",
+    "about": "长躯短腿，胸部明显，源于地下狩猎用途。",
+    "care": "提供防滑地面和缓坡，控制体重。",
+    "similar": [
+      "basset",
+      "corgi",
+      "beagle"
+    ],
+    "aliases": [
+      "腊肠"
+    ],
+    "image": "/images/dachshund.jpg"
+  },
+  {
+    "id": "sheltie",
+    "name": "喜乐蒂牧羊犬",
+    "en": "Shetland Sheepdog",
+    "indices": [
+      230
+    ],
+    "origin": "英国",
+    "size": "小型",
+    "categories": [
+      "工作",
+      "陪伴"
+    ],
+    "roles": [
+      "牧羊"
+    ],
+    "colors": [
+      "貂色",
+      "三色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "双层长毛",
+    "about": "来自设得兰群岛，颈部毛量丰富，耳尖向前折。",
+    "care": "常检查耳后毛结，安排短时互动训练。",
+    "similar": [
+      "collie",
+      "border",
+      "corgi"
+    ],
+    "aliases": [
+      "喜乐蒂"
+    ],
+    "image": "/images/sheltie.jpg"
+  },
+  {
+    "id": "papillon",
+    "name": "蝴蝶犬",
+    "en": "Papillon",
+    "indices": [
+      157
+    ],
+    "origin": "法国、比利时",
+    "size": "小型",
+    "categories": [
+      "观赏",
+      "陪伴"
+    ],
+    "roles": [
+      "伴侣"
+    ],
+    "colors": [
+      "白棕",
+      "三色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "长而细的饰毛",
+    "about": "耳缘长毛如展开的蝶翼，步态轻快。",
+    "care": "用小型益智游戏消耗精力，温和梳理耳毛。",
+    "similar": [
+      "chi",
+      "pom",
+      "york"
+    ],
+    "aliases": [
+      "蝴蝶"
+    ],
+    "image": "/images/papillon.jpg"
+  },
+  {
+    "id": "bernese",
+    "name": "伯恩山犬",
+    "en": "Bernese Mountain Dog",
+    "indices": [
+      239
+    ],
+    "origin": "瑞士",
+    "size": "大型",
+    "categories": [
+      "工作",
+      "陪伴"
+    ],
+    "roles": [
+      "牧场",
+      "拖运"
+    ],
+    "colors": [
+      "三色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "中长披毛",
+    "about": "黑色底毛上分布白色与锈色标记，四肢厚实。",
+    "care": "保持凉爽环境，避免生长期高冲击活动。",
+    "similar": [
+      "golden",
+      "tibet",
+      "rott"
+    ],
+    "aliases": [
+      "伯恩山"
+    ],
+    "image": "/images/bernese.jpg"
+  },
+  {
+    "id": "dane",
+    "name": "大丹犬",
+    "en": "Great Dane",
+    "indices": [
+      246
+    ],
+    "origin": "德国",
+    "size": "大型",
+    "categories": [
+      "工作"
+    ],
+    "roles": [
+      "守护"
+    ],
+    "colors": [
+      "黄褐色",
+      "黑色",
+      "花色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "光滑短毛",
+    "about": "肩高突出，头部长而方，躯干强健。",
+    "care": "提供足够休息空间和防滑地面。",
+    "similar": [
+      "doberman",
+      "rott",
+      "bernese"
+    ],
+    "aliases": [
+      "大丹"
+    ],
+    "image": "/images/dane.jpg"
+  },
+  {
+    "id": "bulldog",
+    "name": "英国斗牛犬",
+    "en": "Bulldog",
+    "indices": [],
+    "origin": "英国",
+    "size": "中型",
+    "categories": [
+      "陪伴"
+    ],
+    "roles": [
+      "伴侣"
+    ],
+    "colors": [
+      "白色",
+      "虎斑"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "细短毛",
+    "about": "头部宽大、肩部厚实，口吻很短。",
+    "care": "选择凉爽时段散步，保持褶皱干爽。",
+    "similar": [
+      "french",
+      "pug",
+      "shar"
+    ],
+    "aliases": [
+      "英斗"
+    ],
+    "image": "/images/bulldog.jpg"
+  },
+  {
+    "id": "collie",
+    "name": "长毛柯利牧羊犬",
+    "en": "Rough Collie",
+    "indices": [
+      231
+    ],
+    "origin": "英国",
+    "size": "大型",
+    "categories": [
+      "工作",
+      "陪伴"
+    ],
+    "roles": [
+      "牧羊"
+    ],
+    "colors": [
+      "貂白色",
+      "三色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "长直外毛，鬃毛丰满",
+    "about": "脸部狭长呈楔形，耳尖向前折。",
+    "care": "每周分区梳理全身，提供有规律的互动。",
+    "similar": [
+      "sheltie",
+      "border",
+      "gsd"
+    ],
+    "aliases": [
+      "苏牧",
+      "苏格兰牧羊犬"
+    ],
+    "image": "/images/collie.jpg"
+  },
+  {
+    "id": "basset",
+    "name": "巴吉度猎犬",
+    "en": "Basset Hound",
+    "indices": [
+      161
+    ],
+    "origin": "英国",
+    "size": "中型",
+    "categories": [
+      "工作",
+      "陪伴"
+    ],
+    "roles": [
+      "嗅猎"
+    ],
+    "colors": [
+      "三色",
+      "柠檬白"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "平滑短毛",
+    "about": "长垂耳、低矮的身躯适合贴近地面追踪气味。",
+    "care": "定期检查垂耳与足爪，控制体重。",
+    "similar": [
+      "beagle",
+      "dachshund",
+      "cocker"
+    ],
+    "aliases": [
+      "巴吉度"
+    ],
+    "image": "/images/basset.jpg"
+  },
+  {
+    "id": "dalmatian",
+    "name": "大麦町犬",
+    "en": "Dalmatian",
+    "indices": [
+      251
+    ],
+    "origin": "克罗地亚",
+    "size": "大型",
+    "categories": [
+      "陪伴",
+      "工作"
+    ],
+    "roles": [
+      "护卫",
+      "伴跑"
+    ],
+    "colors": [
+      "黑白",
+      "棕白"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "短硬密毛",
+    "about": "白底上有黑色或肝色斑点，四肢修长。",
+    "care": "逐步建立运动耐力，户外保持水源充足。",
+    "similar": [
+      "dane",
+      "lab",
+      "doberman"
+    ],
+    "aliases": [
+      "斑点狗"
+    ],
+    "image": "/images/dalmatian.jpg"
+  },
+  {
+    "id": "westie",
+    "name": "西高地白梗",
+    "en": "West Highland White Terrier",
+    "indices": [
+      203
+    ],
+    "origin": "英国",
+    "size": "小型",
+    "categories": [
+      "陪伴",
+      "观赏"
+    ],
+    "roles": [
+      "捕鼠"
+    ],
+    "colors": [
+      "白色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "硬直外毛和软底绒",
+    "about": "耳朵小而直立，头部常修剪成圆形。",
+    "care": "提供嗅闻与挖掘玩具，梳理腿部毛发。",
+    "similar": [
+      "bichon",
+      "schnauzer",
+      "maltese"
+    ],
+    "aliases": [
+      "西高地"
+    ],
+    "image": "/images/westie.jpg"
+  },
+  {
+    "id": "maltese",
+    "name": "马尔济斯犬",
+    "en": "Maltese",
+    "indices": [
+      153
+    ],
+    "origin": "地中海地区",
+    "size": "小型",
+    "categories": [
+      "观赏",
+      "陪伴"
+    ],
+    "roles": [
+      "伴侣"
+    ],
+    "colors": [
+      "白色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "长直丝状被毛",
+    "about": "体形小巧，白色披毛与黑色眼鼻对比明显。",
+    "care": "勤梳理长毛，清洁眼周和足部。",
+    "similar": [
+      "bichon",
+      "shih",
+      "york"
+    ],
+    "aliases": [
+      "马尔济斯"
+    ],
+    "image": "/images/maltese.jpg"
+  },
+  {
+    "id": "springer",
+    "name": "英国史宾格犬",
+    "en": "English Springer Spaniel",
+    "indices": [
+      217
+    ],
+    "origin": "英国",
+    "size": "中型",
+    "categories": [
+      "工作"
+    ],
+    "roles": [
+      "寻回",
+      "搜寻"
+    ],
+    "colors": [
+      "肝白",
+      "黑白"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "波浪状饰毛",
+    "about": "毛色常呈大片分布，垂耳紧贴头部。",
+    "care": "活动后检查耳毛与足趾间杂物。",
+    "similar": [
+      "cocker",
+      "beagle",
+      "lab"
+    ],
+    "aliases": [
+      "史宾格"
+    ],
+    "image": "/images/springer.jpg"
+  },
+  {
+    "id": "cocker",
+    "name": "英国可卡犬",
+    "en": "English Cocker Spaniel",
+    "indices": [
+      219
+    ],
+    "origin": "英国",
+    "size": "中型",
+    "categories": [
+      "陪伴",
+      "工作"
+    ],
+    "roles": [
+      "寻猎"
+    ],
+    "colors": [
+      "金色",
+      "黑色",
+      "花色"
+    ],
+    "styles": [],
+    "group": false,
+    "regions": [],
+    "coat": "柔顺中长毛",
+    "about": "垂耳有长饰毛，体型紧凑，尾部动作丰富。",
+    "care": "梳开耳缘毛结并进行嗅闻游戏。",
+    "similar": [
+      "springer",
+      "basset",
+      "golden"
+    ],
+    "aliases": [
+      "可卡"
+    ],
+    "image": "/images/cocker.jpg"
+  }
+]

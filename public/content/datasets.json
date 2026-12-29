@@ -1,0 +1,200 @@
+{
+  "chinese": [
+    [
+      "中华田园犬",
+      3336
+    ],
+    [
+      "北京犬",
+      480
+    ],
+    [
+      "西施犬",
+      361
+    ],
+    [
+      "松狮犬",
+      329
+    ],
+    [
+      "中国冠毛犬",
+      234
+    ],
+    [
+      "藏獒",
+      205
+    ]
+  ],
+  "groups": [
+    [
+      "中国村落犬",
+      123
+    ],
+    [
+      "中国沙皮犬",
+      8
+    ],
+    [
+      "西施犬",
+      5
+    ],
+    [
+      "松狮犬",
+      4
+    ],
+    [
+      "北京犬",
+      3
+    ],
+    [
+      "中国冠毛犬",
+      2
+    ]
+  ],
+  "items": [
+    {
+      "name": "Tsinghua Dogs",
+      "url": "https://cg.cs.tsinghua.edu.cn/ThuDogs/",
+      "size": "70,428 张 · 130 类",
+      "usage": "细粒度分类与定位",
+      "license": "商用未确认",
+      "download": "https://cg.cs.tsinghua.edu.cn/ThuDogs/TrainValSplit.zip"
+    },
+    {
+      "name": "Stanford Dogs",
+      "url": "https://vision.stanford.edu/aditya86/ImageNetDogs/main.html",
+      "size": "20,580 张 · 120 类",
+      "usage": "跨集去重与基准",
+      "license": "ImageNet 来源，逐图核权",
+      "download": "https://vision.stanford.edu/aditya86/ImageNetDogs/lists.tar"
+    },
+    {
+      "name": "Oxford-IIIT Pet",
+      "url": "https://www.robots.ox.ac.uk/~vgg/data/pets/",
+      "size": "37 类 · 25 个犬类",
+      "usage": "头部与轮廓",
+      "license": "官网 CC BY-SA 4.0，署名及原图权利复核",
+      "download": "https://www.robots.ox.ac.uk/~vgg/data/pets/data/annotations.tar.gz"
+    },
+    {
+      "name": "Kaggle Dogs",
+      "url": "https://www.kaggle.com/competitions/dog-breed-identification/data",
+      "size": "20,579 张 · 120 类（D2L）",
+      "usage": "教学基准",
+      "license": "需接受竞赛规则",
+      "download": "https://www.kaggle.com/competitions/dog-breed-identification/data"
+    },
+    {
+      "name": "Dog10K v7",
+      "url": "https://kiddlabshare.med.umich.edu/dog10K/sample-information/",
+      "size": "2,075 行 · SNP 子集 1,929 行",
+      "usage": "参考群体评估",
+      "license": "按发布版本核权",
+      "download": "https://kiddlabshare.med.umich.edu/dog10K/sample-information/dog10K-alignment-sample-table.2022-02-23-v7.txt"
+    },
+    {
+      "name": "Dog10K 论文",
+      "url": "https://doi.org/10.1186/s13059-023-03023-7",
+      "size": "Genome Biology · 2023",
+      "usage": "群体结构",
+      "license": "论文与数据分开核权",
+      "download": "https://doi.org/10.1186/s13059-023-03023-7"
+    },
+    {
+      "name": "iDog",
+      "url": "https://ngdc.cncb.ac.cn/idog/dogph/pages/download/vcf.jsp",
+      "size": "CanFam4 · 分染色体 VCF",
+      "usage": "变异注释与交叉核验",
+      "license": "核实上游条款",
+      "download": "https://ngdc.cncb.ac.cn/idog/dogph/pages/download/vcf.jsp"
+    },
+    {
+      "name": "中国地方犬研究",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.76hdr7srv",
+      "size": "15 个地方犬种",
+      "usage": "本土覆盖",
+      "license": "Dryad CC0，登录下载，上游与同意范围另核",
+      "download": "https://datadryad.org/dataset/doi:10.5061/dryad.76hdr7srv"
+    },
+    {
+      "name": "Shannon 等",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.v9t5h",
+      "size": "161 个品种及村落犬",
+      "usage": "群体结构比较",
+      "license": "Dryad CC0，登录下载，上游与同意范围另核",
+      "download": "https://datadryad.org/dataset/doi:10.5061/dryad.v9t5h"
+    },
+    {
+      "name": "Cornell",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.266k4",
+      "size": "超过 4,200 只犬（论文）",
+      "usage": "表型与品种标签",
+      "license": "Dryad CC0，登录下载，上游与同意范围另核",
+      "download": "https://datadryad.org/dataset/doi:10.5061/dryad.266k4"
+    },
+    {
+      "name": "NHGRI",
+      "url": "https://research.nhgri.nih.gov/dog_genome/data_release/",
+      "size": "实读 1,355 行 · 150,131 标记",
+      "usage": "PLINK、缺失与 PCA",
+      "license": "按数据发布页协议",
+      "download": "https://research.nhgri.nih.gov/dog_genome/downloads/datasets/SNP/2017-parker-data/"
+    },
+    {
+      "name": "NCBI SRA",
+      "url": "https://www.ncbi.nlm.nih.gov/sra",
+      "size": "按研究项目划分",
+      "usage": "原始读段索引",
+      "license": "逐 BioProject 确认",
+      "download": "https://www.ncbi.nlm.nih.gov/sra"
+    },
+    {
+      "name": "OMIA",
+      "url": "https://omia.org/",
+      "size": "动态变异记录",
+      "usage": "疾病证据审阅",
+      "license": "批量使用需核授权",
+      "download": "https://omia.org/"
+    },
+    {
+      "name": "StanfordExtra",
+      "url": "https://github.com/benjiebob/StanfordExtra",
+      "size": "约 12,000 张",
+      "usage": "姿态与分割",
+      "license": "按申请协议，非独立图源",
+      "download": "https://github.com/benjiebob/StanfordExtra"
+    },
+    {
+      "name": "Darwin’s Ark",
+      "url": "https://github.com/DarwinsArk/DD_Breed-Reference-Panel_V.1",
+      "size": "PLINK 参考面板",
+      "usage": "标签对照",
+      "license": "复核项目及上游许可",
+      "download": "https://github.com/DarwinsArk/DD_Breed-Reference-Panel_V.1"
+    },
+    {
+      "name": "Oxford 论文与数据说明",
+      "size": "Parkhi 等 · 2012",
+      "usage": "前景、头部标注",
+      "url": "https://www.robots.ox.ac.uk/~vgg/data/pets/",
+      "license": "官网说明",
+      "download": "https://www.robots.ox.ac.uk/~vgg/data/pets/"
+    },
+    {
+      "name": "Tsinghua Dogs 论文",
+      "size": "Zou 等 · 2020",
+      "usage": "图源重叠与基准",
+      "url": "https://doi.org/10.1007/s41095-020-0184-6",
+      "license": "见论文",
+      "download": "https://doi.org/10.1007/s41095-020-0184-6"
+    },
+    {
+      "name": "中国地方犬论文",
+      "size": "Frontiers in Genetics · 2019",
+      "usage": "15 群体分母复核",
+      "url": "https://doi.org/10.3389/fgene.2019.01174",
+      "license": "按文章与底层数据分别核实",
+      "download": "https://doi.org/10.3389/fgene.2019.01174"
+    }
+  ]
+}

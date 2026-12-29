@@ -1,0 +1,435 @@
+[
+  {
+    "key": "akita",
+    "article": "https://en.wikipedia.org/wiki/Akita_(dog_breed)",
+    "source": "https://commons.wikimedia.org/wiki/File:Akita_Collage.png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/af/Akita_Collage.png",
+    "author": "Peter Theakston; Keetanii; Melodorakitas; Sevenfatdogs",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "key": "basset",
+    "article": "https://en.wikipedia.org/wiki/Basset_Hound",
+    "source": "https://commons.wikimedia.org/wiki/File:BassetHound_profil.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/cf/BassetHound_profil.jpg",
+    "author": "Cali1008",
+    "license": "Public domain",
+    "terms": ""
+  },
+  {
+    "key": "beagle",
+    "article": "https://en.wikipedia.org/wiki/Beagle",
+    "source": "https://commons.wikimedia.org/wiki/File:Beagle_600.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/55/Beagle_600.jpg",
+    "author": "Sannse",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "key": "bernese",
+    "article": "https://en.wikipedia.org/wiki/Bernese_Mountain_Dog",
+    "source": "https://commons.wikimedia.org/wiki/File:3-BerneseMountainDogInGrass.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/cc/3-BerneseMountainDogInGrass.jpg",
+    "author": "FriendlyToaster",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "key": "bichon",
+    "article": "https://en.wikipedia.org/wiki/Bichon_Frisé",
+    "source": "https://commons.wikimedia.org/wiki/File:Bichon_Fris%C3%A9_-_studdogbichon.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Bichon_Fris%C3%A9_-_studdogbichon.jpg",
+    "author": "Heike Andres",
+    "license": "CC BY-SA 3.0 de",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  {
+    "key": "border",
+    "article": "https://en.wikipedia.org/wiki/Border_Collie",
+    "source": "https://commons.wikimedia.org/wiki/File:Border_Collie_600.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Border_Collie_600.jpg",
+    "author": "Sannse",
+    "license": "GFDL",
+    "terms": "http://www.gnu.org/copyleft/fdl.html"
+  },
+  {
+    "key": "bulldog",
+    "article": "https://en.wikipedia.org/wiki/Bulldog",
+    "source": "https://commons.wikimedia.org/wiki/File:Whitebulldog.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Whitebulldog.jpg",
+    "author": "Av3553 at English Wikipedia .",
+    "license": "GFDL",
+    "terms": "http://www.gnu.org/copyleft/fdl.html"
+  },
+  {
+    "key": "chi",
+    "article": "https://en.wikipedia.org/wiki/Chihuahua_(dog_breed)",
+    "source": "https://commons.wikimedia.org/wiki/File:Chihuahua1_bvdb.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Chihuahua1_bvdb.jpg",
+    "author": "English: Bonnie van den Born, http://www.bonfoto.nl . The original uploader was Cwazi at Dutch Wikipedia . Español: Bonnie van den Born, http://www.bonfoto.nl . subido originalmente nl:User:Cwazi en wikipedia en neerlandés",
+    "license": "GFDL",
+    "terms": "http://www.gnu.org/copyleft/fdl.html"
+  },
+  {
+    "key": "chow",
+    "article": "https://en.wikipedia.org/wiki/Chow_Chow",
+    "source": "https://commons.wikimedia.org/wiki/File:Chow-chow_in_Tallinn.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Chow-chow_in_Tallinn.JPG",
+    "author": "Томасина",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "key": "cocker",
+    "article": "https://en.wikipedia.org/wiki/English_Cocker_Spaniel",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Bill%22_-_Cocker_spaniel_anglais_2.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/7c/%22Bill%22_-_Cocker_spaniel_anglais_2.JPG",
+    "author": "Jean-Pol GRANDMONT",
+    "license": "GFDL",
+    "terms": "http://www.gnu.org/copyleft/fdl.html"
+  },
+  {
+    "key": "collie",
+    "article": "https://en.wikipedia.org/wiki/Rough_Collie",
+    "source": "https://commons.wikimedia.org/wiki/File:Rough-Collie-japan08_%28cropped%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/65/Rough-Collie-japan08_%28cropped%29.jpg",
+    "author": "Yasu w",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "key": "corgi",
+    "article": "https://en.wikipedia.org/wiki/Pembroke_Welsh_Corgi",
+    "source": "https://commons.wikimedia.org/wiki/File:Welsh_Pembroke_Corgi.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/99/Welsh_Pembroke_Corgi.jpg",
+    "author": "Dog breed facts",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "key": "dachshund",
+    "article": "https://en.wikipedia.org/wiki/Dachshund",
+    "source": "https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8%28%EB%8B%A8%EB%AA%A8%EC%A2%85%29_%28Dachshund_%28Short%29%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/be/%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8%28%EB%8B%A8%EB%AA%A8%EC%A2%85%29_%28Dachshund_%28Short%29%29.jpg",
+    "author": "Katemil94",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "key": "dalmatian",
+    "article": "https://en.wikipedia.org/wiki/Dalmatian_(dog)",
+    "source": "https://commons.wikimedia.org/wiki/File:Sun_Dog_Dalmatian.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/68/Sun_Dog_Dalmatian.jpg",
+    "author": "Bradlien",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "key": "dane",
+    "article": "https://en.wikipedia.org/wiki/Great_Dane",
+    "source": "https://commons.wikimedia.org/wiki/File:Dog_niemiecki_%C5%BC%C3%B3%C5%82ty_LM980.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Dog_niemiecki_%C5%BC%C3%B3%C5%82ty_LM980.jpg",
+    "author": "Lilly M",
+    "license": "CC BY-SA 2.5",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  {
+    "key": "doberman",
+    "article": "https://en.wikipedia.org/wiki/Dobermann",
+    "source": "https://commons.wikimedia.org/wiki/File:Dobermann_handling.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Dobermann_handling.jpg",
+    "author": "Miroslav Cacik",
+    "license": "Copyrighted free use",
+    "terms": ""
+  },
+  {
+    "key": "flower",
+    "source": "https://images.unsplash.com/photo-1552053831-71594a27632d",
+    "license": "Unsplash License",
+    "author": "Unsplash",
+    "terms": "https://unsplash.com/license",
+    "original": "https://images.unsplash.com/photo-1552053831-71594a27632d?w=800&h=800&fit=crop&q=86"
+  },
+  {
+    "key": "french",
+    "article": "https://en.wikipedia.org/wiki/French_Bulldog",
+    "source": "https://commons.wikimedia.org/wiki/File:2008-07-28_Dog_at_Frolick_Field.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/18/2008-07-28_Dog_at_Frolick_Field.jpg",
+    "author": "Ildar Sagdejev ( Specious )",
+    "license": "GFDL",
+    "terms": "http://www.gnu.org/copyleft/fdl.html"
+  },
+  {
+    "key": "friends",
+    "source": "https://images.unsplash.com/photo-1558929996-da64ba858215",
+    "license": "Unsplash License",
+    "author": "Unsplash",
+    "terms": "https://unsplash.com/license",
+    "original": "https://images.unsplash.com/photo-1558929996-da64ba858215?w=800&h=800&fit=crop&q=86"
+  },
+  {
+    "key": "golden",
+    "article": "https://en.wikipedia.org/wiki/Golden_Retriever",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_Dukedestiny01_drvd.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Golden_Retriever_Dukedestiny01_drvd.jpg",
+    "author": "Dukedestiny01.jpg : \"Janneke Vreugdenhil\" derivative work: Anka Friedrich ([[User talk:Ankaaswe Trix Friedrich| talk ]])",
+    "license": "Public domain",
+    "terms": ""
+  },
+  {
+    "key": "gsd",
+    "article": "https://en.wikipedia.org/wiki/German_Shepherd",
+    "source": "https://commons.wikimedia.org/wiki/File:German_Shepherd_-_DSC_0346_%2810096362833%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/German_Shepherd_-_DSC_0346_%2810096362833%29.jpg",
+    "author": "gomagoti",
+    "license": "CC BY-SA 2.5",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  {
+    "key": "hero",
+    "source": "https://images.unsplash.com/photo-1587300003388-59208cc962cb",
+    "license": "Unsplash License",
+    "author": "Unsplash",
+    "terms": "https://unsplash.com/license",
+    "original": "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=1920&q=90"
+  },
+  {
+    "key": "hoodie",
+    "source": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee",
+    "license": "Unsplash License",
+    "author": "Unsplash",
+    "terms": "https://unsplash.com/license",
+    "original": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=800&h=800&fit=crop&q=86"
+  },
+  {
+    "key": "husky",
+    "article": "https://en.wikipedia.org/wiki/Siberian_Husky",
+    "source": "https://commons.wikimedia.org/wiki/File:Husky_L.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Husky_L.jpg",
+    "author": "xJaM ( talk · contribs )",
+    "license": "GFDL",
+    "terms": "http://www.gnu.org/copyleft/fdl.html"
+  },
+  {
+    "key": "lab",
+    "article": "https://en.wikipedia.org/wiki/Labrador_Retriever",
+    "source": "https://commons.wikimedia.org/wiki/File:Labrador_on_Quantock_%282175262184%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/34/Labrador_on_Quantock_%282175262184%29.jpg",
+    "author": "IDS.photos from Tiverton, UK",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+    "key": "malamute",
+    "article": "https://en.wikipedia.org/wiki/Alaskan_Malamute",
+    "source": "https://commons.wikimedia.org/wiki/File:Alaskan_Malamute.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Alaskan_Malamute.jpg",
+    "author": "SCMW",
+    "license": "CC BY 3.0",
+    "terms": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+    "key": "malinois",
+    "article": "https://en.wikipedia.org/wiki/File:Malinois_Shepherd3.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Malinois_Shepherd3.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Malinois_Shepherd3.JPG",
+    "author": "Canarian",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "key": "maltese",
+    "article": "https://en.wikipedia.org/wiki/Maltese_dog",
+    "source": "https://commons.wikimedia.org/wiki/File:Maltese_600.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/94/Maltese_600.jpg",
+    "author": "Sannse",
+    "license": "GFDL",
+    "terms": "http://www.gnu.org/copyleft/fdl.html"
+  },
+  {
+    "key": "papillon",
+    "article": "https://en.wikipedia.org/wiki/Papillon_dog",
+    "source": "https://commons.wikimedia.org/wiki/File:Outdoor_Continental_Toy_Spaniel_Papillon.jpeg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Outdoor_Continental_Toy_Spaniel_Papillon.jpeg",
+    "author": "Gvdmoort",
+    "license": "GFDL",
+    "terms": "http://www.gnu.org/copyleft/fdl.html"
+  },
+  {
+    "key": "peke",
+    "article": "https://en.wikipedia.org/wiki/Pekingese",
+    "source": "https://commons.wikimedia.org/wiki/File:1AKC_Pekingese_Dog_Show_2011.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/24/1AKC_Pekingese_Dog_Show_2011.jpg",
+    "author": "SheltieBoy",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "key": "pom",
+    "article": "https://en.wikipedia.org/wiki/Pomeranian_dog",
+    "source": "https://commons.wikimedia.org/wiki/File:Pomeranian.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Pomeranian.JPG",
+    "author": "Blackoranges",
+    "license": "Public domain",
+    "terms": ""
+  },
+  {
+    "key": "poodle",
+    "article": "https://en.wikipedia.org/wiki/Poodle",
+    "source": "https://commons.wikimedia.org/wiki/File:Full_attention_%288067543690%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Full_attention_%288067543690%29.jpg",
+    "author": "Tim Wilson from Blaine, MN, USA",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "key": "pug",
+    "source": "https://images.unsplash.com/photo-1517849845537-4d257902454a",
+    "license": "Unsplash License",
+    "author": "Unsplash",
+    "terms": "https://unsplash.com/license",
+    "original": "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=800&h=800&fit=crop&q=86"
+  },
+  {
+    "key": "pup",
+    "source": "https://images.unsplash.com/photo-1537151608828-ea2b11777ee8",
+    "license": "Unsplash License",
+    "author": "Unsplash",
+    "terms": "https://unsplash.com/license",
+    "original": "https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?w=800&h=800&fit=crop&q=86"
+  },
+  {
+    "key": "report",
+    "source": "https://images.unsplash.com/photo-1561037404-61cd46aa615b",
+    "license": "Unsplash License",
+    "author": "Unsplash",
+    "terms": "https://unsplash.com/license",
+    "original": "https://images.unsplash.com/photo-1561037404-61cd46aa615b?w=800&h=800&fit=crop&q=86"
+  },
+  {
+    "key": "rott",
+    "article": "https://en.wikipedia.org/wiki/Rottweiler",
+    "source": "https://commons.wikimedia.org/wiki/File:Rottweiler_standing_facing_left.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/26/Rottweiler_standing_facing_left.jpg",
+    "author": "Dr. Manfred Herrmann Allgemeiner Deutscher Rottweiler-Klub (ADRK) e.V. http://www.ADRK.de",
+    "license": "GFDL",
+    "terms": "http://www.gnu.org/copyleft/fdl.html"
+  },
+  {
+    "key": "samoyed",
+    "article": "https://en.wikipedia.org/wiki/Samoyed_dog",
+    "source": "https://commons.wikimedia.org/wiki/File:Samojed00.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/18/Samojed00.jpg",
+    "author": "No machine-readable author provided. Pleple2000 assumed (based on copyright claims).",
+    "license": "GFDL",
+    "terms": "http://www.gnu.org/copyleft/fdl.html"
+  },
+  {
+    "key": "schnauzer",
+    "article": "https://en.wikipedia.org/wiki/Miniature_Schnauzer",
+    "source": "https://commons.wikimedia.org/wiki/File:Miniature_Schnauzer_salt_%26_pepper_%28cropped%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/30/Miniature_Schnauzer_salt_%26_pepper_%28cropped%29.jpg",
+    "author": "Canarian",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "key": "shar",
+    "article": "https://en.wikipedia.org/wiki/Shar_Pei",
+    "source": "https://commons.wikimedia.org/wiki/File:Adult_sharpei.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/05/Adult_sharpei.jpg",
+    "author": "Yan Mis/&Den Rakov",
+    "license": "GFDL",
+    "terms": "http://www.gnu.org/copyleft/fdl.html"
+  },
+  {
+    "key": "sheltie",
+    "article": "https://en.wikipedia.org/wiki/Shetland_Sheepdog",
+    "source": "https://commons.wikimedia.org/wiki/File:Shetland_Sheepdog_sable.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Shetland_Sheepdog_sable.jpg",
+    "author": "Flickr user nickobec (Nick Cowie)",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+    "key": "shiba",
+    "article": "https://en.wikipedia.org/wiki/Shiba_Inu",
+    "source": "https://commons.wikimedia.org/wiki/File:Taka_Shiba.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Taka_Shiba.jpg",
+    "author": "Takashiba at English Wikipedia",
+    "license": "Public domain",
+    "terms": ""
+  },
+  {
+    "key": "shih",
+    "article": "https://en.wikipedia.org/wiki/Shih_Tzu",
+    "source": "https://commons.wikimedia.org/wiki/File:Shihtzu_%28cropped%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/df/Shihtzu_%28cropped%29.jpg",
+    "author": "Canino21",
+    "license": "Public domain",
+    "terms": ""
+  },
+  {
+    "key": "springer",
+    "article": "https://en.wikipedia.org/wiki/English_Springer_Spaniel",
+    "source": "https://commons.wikimedia.org/wiki/File:Springer_Spaniel_Wide_Shot.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Springer_Spaniel_Wide_Shot.jpg",
+    "author": "Ratsniffer",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "key": "sun",
+    "source": "https://images.unsplash.com/photo-1558788353-f76d92427f16",
+    "license": "Unsplash License",
+    "author": "Unsplash",
+    "terms": "https://unsplash.com/license",
+    "original": "https://images.unsplash.com/photo-1558788353-f76d92427f16?w=800&h=800&fit=crop&q=86"
+  },
+  {
+    "key": "tibet",
+    "article": "https://en.wikipedia.org/wiki/Tibetan_Mastiff",
+    "source": "https://commons.wikimedia.org/wiki/File:BIR_Grupp_2-_TIBETANSK_MASTIFF%2C_Legenda_Tibeta_Temudzhin_%2823938629470%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/c1/BIR_Grupp_2-_TIBETANSK_MASTIFF%2C_Legenda_Tibeta_Temudzhin_%2823938629470%29.jpg",
+    "author": "Svenska Mässan from Sweden",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "key": "village",
+    "article": "https://en.wikipedia.org/wiki/File:一只正在晒太阳的中华田园犬.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:一只正在晒太阳的中华田园犬.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/eb/%E4%B8%80%E5%8F%AA%E6%AD%A3%E5%9C%A8%E6%99%92%E5%A4%AA%E9%98%B3%E7%9A%84%E4%B8%AD%E5%8D%8E%E7%94%B0%E5%9B%AD%E7%8A%AC.jpg",
+    "author": "热血小亮",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "key": "westie",
+    "article": "https://en.wikipedia.org/wiki/West_Highland_White_Terrier",
+    "source": "https://commons.wikimedia.org/wiki/File:West_Highland_White_Terrier_Krakow.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/2c/West_Highland_White_Terrier_Krakow.jpg",
+    "author": "Christopher Walker from Krakow, Poland",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "key": "xiasi",
+    "article": "https://en.wikipedia.org/wiki/File:Wire-haired-Xiasi-Quan-in-the-small-horned-Miao-village-of-Boji-southern-China.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wire-haired-Xiasi-Quan-in-the-small-horned-Miao-village-of-Boji-southern-China.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Wire-haired-Xiasi-Quan-in-the-small-horned-Miao-village-of-Boji-southern-China.jpg",
+    "author": "Marie-Dominique Crapon de Caprona, Peter Savolainen",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "key": "york",
+    "article": "https://en.wikipedia.org/wiki/Yorkshire_Terrier",
+    "source": "https://commons.wikimedia.org/wiki/File:%282_version%29_Grupp_3%2C_YORKSHIRETERRIER%2C_NO_UCH_SE_UCH_Oxzar_Amazing_Bel%E2%80%99s_Toffy_%2824310212305%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/41/%282_version%29_Grupp_3%2C_YORKSHIRETERRIER%2C_NO_UCH_SE_UCH_Oxzar_Amazing_Bel%E2%80%99s_Toffy_%2824310212305%29.jpg",
+    "author": "Svenska Mässan from Sweden",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+]
