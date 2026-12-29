@@ -1,0 +1,9 @@
+{
+  "bytes": 51143815,
+  "sha256": "e437c8bedfda08c29de36dab5384079036c5cf66344e8a564033888b071d2fbc",
+  "parts": [
+    "weights/e437c8bedfda08c2-0.bin",
+    "weights/e437c8bedfda08c2-1.bin",
+    "weights/e437c8bedfda08c2-2.bin"
+  ]
+}
